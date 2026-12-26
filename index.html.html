@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С днём рождения, Алина!</title>
+<style>
+:root{--pink:#ff8fab;--rose:#ff4d7d;--cream:#fff4f6;--ink:#54283b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#180e1c;overflow-x:hidden}
+.deck{scroll-snap-type:y mandatory}
+.slide{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:clamp(24px,6vw,70px);overflow:hidden;scroll-snap-align:start;background:radial-gradient(circle at 20% 20%,#65324d 0,transparent 35%),linear-gradient(135deg,#211323,#4a2038 55%,#1d1224)}
+.slide:nth-child(even){background:radial-gradient(circle at 80% 20%,#82415b 0,transparent 35%),linear-gradient(145deg,#32182d,#6b3049 60%,#211323)}
+.content{position:relative;z-index:2;max-width:850px;animation:rise 1s both}
+.kicker{font:600 12px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#ffc4d2}
+h1,h2{font-weight:normal;margin:14px 0;color:#fff4f6}
+h1{font-size:clamp(48px,10vw,100px);line-height:1.02}
+h2{font-size:clamp(36px,7vw,68px)}
+p{font-size:clamp(18px,2.7vw,25px);line-height:1.65;color:#ffe8ee;margin:18px auto;max-width:700px}
+.script{font-style:italic;color:#ffb5c8}
+.heart{font-size:clamp(54px,9vw,100px);display:inline-block;filter:drop-shadow(0 0 22px #ff719b);animation:beat 1.4s infinite}
+.rule{width:90px;height:2px;background:#ff9ab5;margin:28px auto}
+.signature{font-style:italic;color:#ffc1d1;font-size:clamp(20px,3vw,28px);margin-top:30px}
+.badge{display:inline-block;border:1px solid #ffadc2;border-radius:99px;padding:10px 20px;color:#ffdce5;font:13px Arial,sans-serif;letter-spacing:2px;margin-top:18px}
+.floating{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.floating span{position:absolute;bottom:-50px;color:#ff9db7;opacity:.5;animation:floatUp linear infinite}
+.floating span:nth-child(1){left:8%;font-size:25px;animation-duration:12s}
+.floating span:nth-child(2){left:25%;font-size:17px;animation-duration:16s;animation-delay:2s}
+.floating span:nth-child(3){left:48%;font-size:30px;animation-duration:14s;animation-delay:4s}
+.floating span:nth-child(4){left:72%;font-size:20px;animation-duration:18s;animation-delay:1s}
+.floating span:nth-child(5){left:90%;font-size:28px;animation-duration:13s;animation-delay:5s}
+.photo-frame{width:min(260px,65vw);aspect-ratio:1;border:2px solid #ffb5c8;border-radius:50%;margin:26px auto;display:grid;place-items:center;box-shadow:0 0 0 12px #ffb5c81c,0 0 50px #ff6d9a55;background:linear-gradient(145deg,#71354f,#321b30);font-size:90px;animation:glow 3s ease-in-out infinite}
+.note{padding:25px 30px;border:1px solid #ffadc255;background:#ffffff0b;border-radius:20px;backdrop-filter:blur(8px)}
+.nav{position:fixed;z-index:5;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.nav a{width:9px;height:9px;border-radius:50%;background:#ffc2d2aa;border:1px solid #fff4f6}
+.nav a:hover{background:#fff}
+.hint{position:absolute;bottom:22px;left:0;right:0;color:#ffd5df;font:11px Arial,sans-serif;letter-spacing:2px;opacity:.75}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.13)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
+@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 12px #ffb5c81c,0 0 35px #ff6d9a44}50%{box-shadow:0 0 0 18px #ffb5c81c,0 0 65px #ff6d9a88}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Навигация по страницам">
+<a href="#p1" aria-label="Страница 1"></a><a href="#p2" aria-label="Страница 2"></a><a href="#p3" aria-label="Страница 3"></a><a href="#p4" aria-label="Страница 4"></a><a href="#p5" aria-label="Страница 5"></a><a href="#p6" aria-label="Страница 6"></a><a href="#p7" aria-label="Страница 7"></a>
+</nav>
+<main class="deck">
+<section class="slide" id="p1"><div class="floating"><span>♥</span><span>✦</span><span>♥</span><span>♡</span><span>✧</span></div><div class="content"><div class="kicker">особенный день • особенные слова</div><div class="heart">♥</div><h1>С днём<br><span class="script">рождения,</span><br>Алина!</h1><div class="rule"></div><p>Сегодня хочется сказать тебе несколько тёплых слов — от всего сердца.</p><div class="badge">ЛИСТАЙ ВНИЗ ↓</div></div><div class="hint">СТРАНИЦА 1 ИЗ 7</div></section>
+<section class="slide" id="p2"><div class="floating"><span>♡</span><span>♥</span><span>✧</span><span>♡</span><span>♥</span></div><div class="content"><div class="kicker">сегодня твой день</div><h2>Пусть всё<br>будет <span class="script">красиво</span></h2><div class="rule"></div><p>Алина, желаю тебе побольше поводов улыбаться, приятных неожиданностей и моментов, которые хочется запомнить надолго.</p><p class="script">Пусть каждый новый день приносит что-то хорошее.</p></div><div class="hint">СТРАНИЦА 2 ИЗ 7</div></section>
+<section class="slide" id="p3"><div class="floating"><span>✦</span><span>♡</span><span>♥</span><span>✧</span><span>♡</span></div><div class="content"><div class="kicker">ты заслуживаешь самого лучшего</div><h2>Больше <span class="script">счастья</span></h2><div class="photo-frame">🌷</div><p>Желаю, чтобы рядом были искренние люди, чтобы мечты постепенно становились реальностью, а в душе всегда оставалось место для радости.</p></div><div class="hint">СТРАНИЦА 3 ИЗ 7</div></section>
+<section class="slide" id="p4"><div class="floating"><span>♥</span><span>♡</span><span>✧</span><span>♥</span><span>♡</span></div><div class="content"><div class="kicker">немного нежности</div><h2>Ты — <span class="script">особенная</span></h2><div class="rule"></div><div class="note"><p>Пусть в твоей жизни будет много заботы, тепла и красивых историй. Пусть тебя ценят, поддерживают и чаще напоминают, насколько ты замечательная.</p></div><p class="script">И пусть сердце всегда выбирает то, что делает его счастливым.</p></div><div class="hint">СТРАНИЦА 4 ИЗ 7</div></section>
+<section class="slide" id="p5"><div class="floating"><span>♡</span><span>✦</span><span>♡</span><span>♥</span><span>✧</span></div><div class="content"><div class="kicker">пусть сбывается</div><h2>Мечтай <span class="script">смелее</span></h2><div class="rule"></div><p>Желаю тебе путешествий, вдохновения, новых впечатлений и маленьких чудес в обычные дни.</p><p>Пусть планы складываются, возможности появляются вовремя, а поводов гордиться собой становится всё больше.</p><div class="heart">✧</div></div><div class="hint">СТРАНИЦА 5 ИЗ 7</div></section>
+<section class="slide" id="p6"><div class="floating"><span>♥</span><span>♡</span><span>♥</span><span>✧</span><span>♡</span></div><div class="content"><div class="kicker">самое главное</div><h2>Береги своё <span class="script">счастье</span></h2><div class="rule"></div><p>Не сомневайся в себе, не бойся начинать новое и всегда оставляй время на то, что радует именно тебя.</p><p>Пусть этот год станет для тебя добрым, ярким и наполненным любовью.</p><div class="signature">Ты достойна всего самого прекрасного.</div></div><div class="hint">СТРАНИЦА 6 ИЗ 7</div></section>
+<section class="slide" id="p7"><div class="floating"><span>♥</span><span>✧</span><span>♡</span><span>♥</span><span>✦</span></div><div class="content"><div class="kicker">и напоследок…</div><div class="heart">♥</div><h2>С днём рождения,<br><span class="script">Алина!</span></h2><p>Спасибо, что ты есть. Желаю тебе бесконечного тепла, искренних улыбок и любви — такой, от которой на душе становится светло.</p><div class="rule"></div><p class="signature">С самыми тёплыми пожеланиями,<br>от меня ❤️</p><div class="badge">ОБНИМАЮ СЛОВАМИ</div></div><div class="hint">СТРАНИЦА 7 ИЗ 7 • КОНЕЦ</div></section>
+</main>
+</body>
+</html>
